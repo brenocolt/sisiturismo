@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sisi Viagens - Lazer &amp; Gastronomia</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#400012",
+                    "tertiary-fixed": "#ffd9dd",
+                    "secondary": "#74575c",
+                    "on-surface-variant": "#554244",
+                    "tertiary-container": "#753f47",
+                    "on-surface": "#1c1b1b",
+                    "surface-variant": "#e5e2e1",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary-container": "#ffaab6",
+                    "secondary-fixed-dim": "#e2bdc3",
+                    "tertiary": "#5a2931",
+                    "on-primary-fixed-variant": "#80253a",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1c1b1b",
+                    "surface-container": "#f0eded",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#313030",
+                    "background": "#fcf9f8",
+                    "primary-container": "#8b2e42",
+                    "primary": "#6d162c",
+                    "surface": "#fcf9f8",
+                    "primary-fixed": "#ffd9dd",
+                    "surface-container-low": "#f6f3f2",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#785b60",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#2a151a",
+                    "inverse-primary": "#ffb2bc",
+                    "secondary-fixed": "#ffd9df",
+                    "tertiary-fixed-dim": "#fcb3bc",
+                    "secondary-container": "#fdd6dc",
+                    "outline": "#887274",
+                    "on-tertiary-fixed": "#360d15",
+                    "on-secondary-fixed-variant": "#5a4045",
+                    "surface-tint": "#9f3d51",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-dim": "#dcd9d9",
+                    "on-tertiary-fixed-variant": "#6b373f",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb2bc",
+                    "outline-variant": "#dbc0c2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "on-tertiary-container": "#f6aeb6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "card-gap": "2px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "display": ["Hanken Grotesk"],
+                    "headline-sm": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-caps": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary selection:text-white">
+<!-- TopNavBar Standardized -->
+<nav class="docked full-width top-0 sticky z-50 backdrop-blur-md bg-surface/10 dark:bg-inverse-surface/10 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6">
+<div class="flex items-center gap-8">
+<a class="text-label-caps font-label-caps text-on-surface dark:text-inverse-on-surface opacity-80 hover:opacity-100 transition-opacity uppercase" href="#">Cataratas</a>
+<a class="text-label-caps font-label-caps text-on-surface dark:text-inverse-on-surface opacity-80 hover:opacity-100 transition-opacity uppercase" href="#">Compras</a>
+<a class="text-label-caps font-label-caps text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 uppercase" href="#">Atrações</a>
+<a class="text-label-caps font-label-caps text-on-surface dark:text-inverse-on-surface opacity-80 hover:opacity-100 transition-opacity uppercase" href="#">Gastronomia</a>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="text-headline-sm font-headline-sm font-bold tracking-tighter text-primary-container">Sisi Viagens</h1>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<button class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[921px] flex flex-col justify-center items-center text-center px-margin-mobile bg-inverse-surface overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center opacity-40" data-alt="A cinematic, wide-angle shot of the Puerto Iguazú waterfront at twilight, with the Tancredo Neves Bridge illuminated in the background. The sky is a deep indigo and violet, reflecting in the calm river water." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBElV5tFUCthj0FTmelO91_5mRfRKlIEVdbr1GT5QCjFpEfBlgurMrzBN0mm87Td-E-FHw8O8uMCq1Q4bL8Edb33fNOejY6UAeYKCXSGWK7C-p6ZxrfTJLY5oe0Z_J2b3boNQHg4l0cDyDv4wEPBaw5I_oQhiORD08fzOA3z5cJ41KdocKqwLlVMIejEluItnGzh8TqL3z1WW3qQR8xRVqxMwshYokpl9m9Up4EzQ8h9ZlmiEYo4Og')"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<h2 class="text-headline-lg-mobile md:text-display font-display text-white mb-8">Noites Vibrantes. Sabores Inesquecíveis.</h2>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="bg-white text-on-surface px-8 py-4 text-label-caps font-label-caps border border-white hover:bg-transparent hover:text-white transition-all duration-300">
+                    EXPLORAR NOITE EM PUERTO
+                </button>
+<button class="border border-white text-white px-8 py-4 text-label-caps font-label-caps hover:bg-white hover:text-on-surface transition-all duration-300">
+                    SABORES DA ARGENTINA
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 flex flex-col items-center gap-2">
+<span class="text-label-caps font-label-caps tracking-widest uppercase">Explore</span>
+<span class="material-symbols-outlined animate-bounce">expand_more</span>
+</div>
+</section>
+<!-- Category Horizontal Strip -->
+<section class="bg-inverse-surface py-12 overflow-x-auto hide-scrollbar">
+<div class="flex px-margin-mobile md:px-margin-desktop gap-card-gap">
+<div class="flex-none group cursor-pointer">
+<span class="text-label-caps font-label-caps text-white/60 mb-4 block uppercase px-2">Lazer</span>
+<div class="w-72 aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up photography of the Yup Star Foz ferris wheel during sunset." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMNBnvGI2ENLjbWbkSCXxgnVDbGAqb70J3U0BFUrvcyiPecRGutplcMQCq-xhZBiaaVQaBEkgzdV05JF7AJu8jtD9ETfNz-IkUk9R4YuIQ1qAb-XYP1IV1oF_CczCJy0oCcNYtRze7d6Tljo4aQs81_ZpNEAk27SdEycEPDQNLDxWKvkjXwvAUTEI3McmeOY55rlKeS8IA3hbe5hL7mJOT3Ljb8jXd7krHlXOg008eIl1InwE_HeY"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="text-headline-sm font-headline-sm">Roda Gigante</p>
+</div>
+</div>
+</div>
+<div class="flex-none group cursor-pointer">
+<span class="text-label-caps font-label-caps text-white/60 mb-4 block uppercase px-2">Natureza</span>
+<div class="w-72 aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Interior of the Wonder Park aquarium in Foz do Iguaçu." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSIpk_JU7OeTA2CIztjih-sb7_YeabOm86AeyJ6pue84vmf_JZyH7n4RsHZHTPJPgg5Xd3Qx5uHoiBxpN43nNRonq2DhmXXWbASQGeNjQmOgWWdgUz7WXKoM9g8mzDdIkULyn2VjtnX2mTVR6zVBtR9x_VijZXyHwZIPtX5k6uRQ9J0-wJam0qoHSjiNw6Ym54tUlScAflhn_rygcJdfzeEeTYfEWt1vc-anrOJYpCOlzvp0BlN3U"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="text-headline-sm font-headline-sm">Aquário Wonder</p>
+</div>
+</div>
+</div>
+<div class="flex-none group cursor-pointer">
+<span class="text-label-caps font-label-caps text-white/60 mb-4 block uppercase px-2">Sabor</span>
+<div class="w-72 aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A gourmet Argentine Parrilla grill with premium cuts of meat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYUrgfSOFObPfDczuPS4mi0xrPXImqHaS7jdXPkBQh018_ZZjD9-MhIlhTZ70a4ESY6cH7wkovD6fwTW7DDH0cEM_Obd83HpDIBIfY3ihu_yAfNANA50dIdF1ggCe4KPrcUuqBgX3PoW8jeHb3ubFV-Mx1iO2Js5y6E9AevTA7wyrwNSPfTTW-HrW6VrF38P4hhmz4uSZeHvQbUxjMJVYSUSwpMkkLZI83ivb5pSfuYeR_kJaHql4"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="text-headline-sm font-headline-sm">Churrascarias</p>
+</div>
+</div>
+</div>
+<div class="flex-none group cursor-pointer">
+<span class="text-label-caps font-label-caps text-white/60 mb-4 block uppercase px-2">Vida Noturna</span>
+<div class="w-72 aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A vibrant evening scene at the Feirinha de Puerto Iguazú." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXBPJIsUbWPkm6JIXSKmw4JKw5gvRAhE1qkaAsYwqfOSOhDsihPPgi1qbv7VfwzMwJ_iXaXW_ehy1QK5ehC2MY_ggpcN13OM0hmuXFn9aM7y5sYS011jdoVT4Tqx2dwxDtUPooKVmDBHxsI4Ie7iKkdN9UvSwMpR0zWaLn9Ss59Fbp88PNClQ9DXbswp9wh6kLTxFj6a9b6iYgSmL2Gj8C3Bu8Lg8OKNUBU7D_kcDF7Rqy-BpUgAs"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="text-headline-sm font-headline-sm">Puerto Iguazú</p>
+</div>
+</div>
+</div>
+<div class="flex-none group cursor-pointer">
+<span class="text-label-caps font-label-caps text-white/60 mb-4 block uppercase px-2">Vinhos</span>
+<div class="w-72 aspect-[3/4] relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An elegant wine cellar or wine shop in Argentina." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_oFlN9GwKweB5gouiNBP6dhs9Gxi7pwTnwz1anghF70-t52HolSEOf-SRqUs2lKvPgaYY8B2lrVOJ9-wfFazgOHyYw3248j8Ede6uqZcfAMmjoJNRKrHJxT72HDEVDt7ES9rnT-0TAiyEDanyeDYNwFQ2HJCVWkdHVBi0vrx-s6NC1GdBgufZjWU6Sxp8FSUV7xfMwsQbbY4ZcPzFbBk5YK63i_ycYi-YhKuHHq-WXwEOe7yeY38"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="text-headline-sm font-headline-sm">The Argentine Experience</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sabores da Argentina Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-label-caps font-label-caps text-primary mb-4 block tracking-[0.2em] uppercase">Gastronomia Regional</span>
+<h3 class="text-headline-lg-mobile md:text-headline-lg font-display text-on-surface">Sabores da Argentina</h3>
+<p class="mt-6 text-body-lg text-on-surface-variant max-w-lg">Atravesse a fronteira e mergulhe em uma jornada sensorial. De cortes nobres preparados na parrilla a vinhos Malbec premiados, a noite em Puerto Iguazú é um convite ao prazer.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-outline flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 border border-outline flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="relative group cursor-pointer overflow-hidden aspect-video md:aspect-auto h-full">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="A top-down view of a traditional Argentine dinner table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWJFwJB90_GFmTFJFNbcXv88j2paQz9gGLurGgs7s5jIaAHbMM3sKSrO_IjER-ztc9GJry_UMJ71jQDMxNKVF-kdNBH1bIgLuTVz6DUf6RKi20l0VKadYVJ3II6tbwFjo7X4KEQvxnsEN885e1mSzHrrNOpFZuV29clAdcE-M4NPsN1ToD_Fq4Pahxq1SYXt5tkiprzVwIycsF8rJ9z_qVo5Ro65GJ0wZ2Dbu7gHB4BiU6y1mq228"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<h4 class="text-white text-headline-sm font-headline-sm mb-2">Churrascarias de Elite</h4>
+<p class="text-white/80 text-body-md mb-6">Descubra os cortes mais exclusivos de Puerto Iguazú.</p>
+<button class="text-white text-label-caps font-label-caps border-b border-white pb-1 hover:border-primary hover:text-primary transition-all">VER OPÇÕES</button>
+</div>
+</div>
+<div class="grid grid-rows-2 gap-gutter">
+<div class="relative group cursor-pointer overflow-hidden h-[300px]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="Detailed close up of a hand pouring dark red wine into a glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsFzNshipz0FI-6LBE5xhtY2rcYq-eAzmzMsv7GNRB9AjBD_30Ubnt0l0mvjAB9WU8zbchZXtHtdouKUWgWhwI9NaJFujeE3NAzUDFzLImKCxjfgdNgOkvQJ1wJDZyySFk9A6SN-M6DKsn2SJfqFloAseEByb6a_QTTdumOPPkZU23oi71x_lynvyzeBXgcn55rFZgLl1XxLJj8sOTEOQlW2dgOMA2BJEfsK5W9NigG01ic3dwU0w"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="text-white text-headline-sm font-headline-sm mb-2">Degustação de Vinhos</h4>
+<button class="text-white text-label-caps font-label-caps border-b border-white pb-1 hover:border-primary hover:text-primary transition-all">SAIBA MAIS</button>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden h-[300px]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="A lively evening market scene at the Puerto Iguazú border." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjtySC61tzrUOlv0lFCKqJzzmzvGg27J33HOo48hw8_wRc5rjxw0Aq5gsDZvKbyDW14Xdky8a3em4unix9n4Co3DxOSlQyUhWfBwjWJCPnhNC2pAatCRH6SXmM5T9CWsv-z2aWWRUVytXdHhZYixsfb1_puz0wflplCtVJG1Fg29YwZ0QOf_SGcJWWSJQ14CcbHIlNwL15ZMmlS9P7m7ZA-cpMpX5IiCp1k5p-oddkXy3igLNdarM"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="text-white text-headline-sm font-headline-sm mb-2">Feirinha de Puerto</h4>
+<button class="text-white text-label-caps font-label-caps border-b border-white pb-1 hover:border-primary hover:text-primary transition-all">VISITAR</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Diversão para a Família Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="mb-16 text-center max-w-3xl mx-auto">
+<span class="text-label-caps font-label-caps text-primary mb-4 block tracking-[0.2em] uppercase">Entretenimento</span>
+<h3 class="text-headline-lg-mobile md:text-headline-lg font-display text-on-surface">Diversão para toda a Família</h3>
+<p class="mt-6 text-body-lg text-on-surface-variant">Momentos mágicos que encantam todas as idades. Das alturas da Roda Gigante ao mistério das águas do Aquário.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-card-gap">
+<!-- Card 1 -->
+<div class="bg-white p-8 border border-outline-variant group hover:bg-primary transition-all duration-500 cursor-pointer">
+<div class="h-64 overflow-hidden mb-8">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="High angle view from a Ferris wheel cabin." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlP3NT-uN0sY3qDlH9LNtIKYUoHHjBFZPezJV4zkxyskDYbTjl2gJq3uoQb8NR7fQHAW_XQB3z_NaL3ep1LR5TGXqDupBTjhcuJkXKTSej7snMKKwEBvl8L_R9ZKiB4lVgOUuU6MQ8_Xp9uHGizggSPC6K3wWbLX-q_-wu0oSuiZNrMFCuFwF-X5ByG1-5A8g3w7wCf2kkEfXORMZzLOYTuAnK1xz-P7Aj7xZYOasml0E8Rexy-A8"/>
+</div>
+<span class="text-label-caps font-label-caps text-primary group-hover:text-white/60 mb-2 block">LAZER</span>
+<h5 class="text-headline-sm font-headline-sm mb-4 group-hover:text-white transition-colors">Roda Gigante Yup Star</h5>
+<p class="text-body-md text-on-surface-variant group-hover:text-white/80 mb-8 transition-colors">A melhor vista da tríplice fronteira em uma experiência confortável e segura.</p>
+<div class="flex items-center gap-2 group-hover:text-white transition-colors">
+<span class="text-label-caps font-label-caps">VER INGRESSOS</span>
+<span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 border border-outline-variant group hover:bg-primary transition-all duration-500 cursor-pointer">
+<div class="h-64 overflow-hidden mb-8">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A magical scene inside an aquarium tunnel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6B-uNwnmxT32glMyiab5O8Ch0rTuij7ied25pOBq9Xe_9FEFAixPBEvIyhkU7pM4OrKp7js8EahssMnuPaDn258RTd94eZEGx6UuzhgS7alOmqWiHSzz67VL4IbafOAuXmNXq3xduOYO4Egov-xfAia5zvptLEhfdikkfW8wpWDI6Fdt3onhWMr6FMGoKlUF15xOEAYU29kKOS5EcALve0Cttdk1NEDvSTTnFMoyko0htLB0RIdA"/>
+</div>
+<span class="text-label-caps font-label-caps text-primary group-hover:text-white/60 mb-2 block">CIÊNCIA</span>
+<h5 class="text-headline-sm font-headline-sm mb-4 group-hover:text-white transition-colors">Aquário Wonder Park</h5>
+<p class="text-body-md text-on-surface-variant group-hover:text-white/80 mb-8 transition-colors">Um mergulho fascinante nos ecossistemas aquáticos locais e internacionais.</p>
+<div class="flex items-center gap-2 group-hover:text-white transition-colors">
+<span class="text-label-caps font-label-caps">EXPLORAR</span>
+<span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 border border-outline-variant group hover:bg-primary transition-all duration-500 cursor-pointer">
+<div class="h-64 overflow-hidden mb-8">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A beautiful sunset shot of a luxurious resort pool." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQD7wpGxMttxkhOall2xCKXpd7ropsovT04vd0bHPM4xHFjk8PI4zmidWBhlesXF7xhtr0PE1Rzrguy-bdgUxfjhaSTxsMlmsBdB-qlzvROpIujrxiGFQYWFPk4zFh0C_2EwV0sLc1Dt3PGNPki6z7XUmY8fH2MYm9ZFM5TOWQyAIRlp7_qzYsrkNoyoo1dAHdO_bTVH4U_VT7LN1fkuv4jw7E4oYQv_TLu70BCmC94PjctnPfpPw"/>
+</div>
+<span class="text-label-caps font-label-caps text-primary group-hover:text-white/60 mb-2 block">RELAX</span>
+<h5 class="text-headline-sm font-headline-sm mb-4 group-hover:text-white transition-colors">Resorts e Diversão</h5>
+<p class="text-body-md text-on-surface-variant group-hover:text-white/80 mb-8 transition-colors">A infraestrutura completa para que pais e filhos aproveitem o melhor de Foz.</p>
+<div class="flex items-center gap-2 group-hover:text-white transition-colors">
+<span class="text-label-caps font-label-caps">CONSULTAR</span>
+<span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative py-section-gap px-margin-mobile flex items-center justify-center text-center overflow-hidden">
+<div class="absolute inset-0 bg-primary z-0 opacity-10">
+<div class="w-full h-full opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #6d162c 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="text-headline-lg font-display mb-8">Sua aventura em Foz começa com a Sisi.</h2>
+<p class="text-body-lg mb-10 text-on-surface-variant">Roteiros personalizados para quem busca o extraordinário. Fale com nossos consultores agora.</p>
+<button class="bg-primary text-white px-12 py-5 text-label-caps font-label-caps hover:bg-primary-container transition-all">RESERVAR AGORA</button>
+</div>
+</section>
+</main>
+<!-- Footer Standardized -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap w-full">
+<div class="md:col-span-1">
+<h2 class="text-headline-sm font-headline-sm font-bold text-primary-container mb-6">Sisi Viagens</h2>
+<p class="text-body-md text-on-surface-variant max-w-xs">Curadoria de experiências exclusivas em Foz do Iguaçu e região.</p>
+</div>
+<div>
+<h6 class="text-label-caps font-label-caps text-on-surface mb-6 uppercase">Menu</h6>
+<ul class="space-y-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Cataratas</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Gastronomia</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Trabalhe Conosco</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-label-caps font-label-caps text-on-surface mb-6 uppercase">Legal</h6>
+<ul class="space-y-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Termos de Uso</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Política de Privacidade</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-label-caps font-label-caps text-on-surface mb-6 uppercase">Contato</h6>
+<ul class="space-y-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Instagram
+                </a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-sm">phone_iphone</span> WhatsApp
+                </a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+<p class="text-label-caps font-label-caps text-on-surface-variant">© 2024 Sisi Viagens e Turismo. Foz do Iguaçu, Brasil.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+<span class="material-symbols-outlined text-on-surface-variant">lock</span>
+<span class="material-symbols-outlined text-on-surface-variant">verified_user</span>
+</div>
+</div>
+</footer>
+<script>
+    // Micro-interactions and subtle scroll effects
+    window.addEventListener('scroll', () => {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) {
+            nav.classList.add('py-4', 'bg-surface/80');
+            nav.classList.remove('py-6', 'bg-surface/10');
+        } else {
+            nav.classList.add('py-6', 'bg-surface/10');
+            nav.classList.remove('py-4', 'bg-surface/80');
+        }
+    });
+
+    // Simple parallax on hero
+    window.addEventListener('scroll', () => {
+        const heroImg = document.querySelector('section div div[style*="background-image"]');
+        const scrolled = window.pageYOffset;
+        if(heroImg) {
+            heroImg.style.transform = `translateY(${scrolled * 0.3}px)`;
+        }
+    });
+</script>
+</body></html>

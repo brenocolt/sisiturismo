@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sisi Viagens - Foz do Iguaçu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#e2bdc3",
+                        "on-tertiary-container": "#f6aeb6",
+                        "primary-fixed": "#ffd9dd",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary-fixed": "#360d15",
+                        "secondary-fixed": "#ffd9df",
+                        "secondary": "#74575c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#6b373f",
+                        "on-primary-fixed": "#400012",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#313030",
+                        "on-secondary-container": "#785b60",
+                        "on-surface-variant": "#554244",
+                        "on-surface": "#1c1b1b",
+                        "on-background": "#1c1b1b",
+                        "tertiary": "#5a2931",
+                        "outline": "#887274",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#ffd9dd",
+                        "primary-container": "#8b2e42",
+                        "on-secondary-fixed-variant": "#5a4045",
+                        "on-primary-fixed-variant": "#80253a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#dbc0c2",
+                        "surface-variant": "#e5e2e1",
+                        "tertiary-container": "#753f47",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#ffb2bc",
+                        "on-primary-container": "#ffaab6",
+                        "surface-container": "#f0eded",
+                        "primary": "#6d162c",
+                        "secondary-container": "#fdd6dc",
+                        "background": "#fcf9f8",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-fixed": "#2a151a",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary-fixed-dim": "#fcb3bc",
+                        "primary-fixed-dim": "#ffb2bc",
+                        "surface-tint": "#9f3d51"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "card-gap": "2px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "display": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .text-overlay-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.6) 100%);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar Shell -->
+<nav class="docked full-width top-0 sticky z-50 backdrop-blur-md bg-surface/10 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6">
+<div class="flex items-center gap-8">
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-label-caps font-label-caps text-primary border-b-2 border-primary pb-1" href="#">Cataratas</a>
+<a class="text-label-caps font-label-caps text-on-surface opacity-80 hover:opacity-100 transition-opacity hover:text-primary" href="#">Compras</a>
+<a class="text-label-caps font-label-caps text-on-surface opacity-80 hover:opacity-100 transition-opacity hover:text-primary" href="#">Atrações</a>
+<a class="text-label-caps font-label-caps text-on-surface opacity-80 hover:opacity-100 transition-opacity hover:text-primary" href="#">Gastronomia</a>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<span class="text-headline-sm font-headline-sm font-bold tracking-tighter text-primary">Sisi Viagens</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center bg-surface-container/50 px-4 py-2 rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<span class="ml-2 text-label-caps font-label-caps opacity-50">BUSCAR</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface hover:text-primary transition-colors cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+<span class="material-symbols-outlined text-on-surface hover:text-primary transition-colors cursor-pointer" data-icon="person">person</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-[90vh] w-full overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10s] hover:scale-105" data-alt="A breathtaking, wide-angle cinematic shot of the Iguazu Falls at sunrise. The massive cascades are surrounded by lush green Atlantic Forest, with mist rising into a soft pink and orange sky. The water is powerful and detailed, captured with a professional landscape photography style that emphasizes the raw majesty of nature and a premium, high-contrast aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwtm3Xq9ogqnT26yyVS4kbhqhdR8PRirl3Z7vhNMn-erjWkjfWmOm3Fy9kNEY1xdXo6ltweXGuV861z-Yh3SG37buamCvJbUR8pe89tzr-emyUF6ZZjMiS7Tr6v1m4-IBRNv9s1FTfBLqOSNedyMGTqt3n4Em4Qh8E0pLNbjsCpgATFbE4ec_ZHT6lrqXbpG85e-Rao7oPHIyDi9l8KTbUsVTNPQM399sRGZfwh_I0uvjE4vaeIjI')">
+</div>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="relative z-10 h-full flex flex-col justify-end px-margin-mobile md:px-margin-desktop pb-24 max-w-7xl mx-auto w-full">
+<div class="space-y-6 max-w-4xl">
+<p class="text-label-caps font-label-caps text-white tracking-[0.3em] uppercase">Experiência Curada</p>
+<h1 class="text-white font-display text-[56px] md:text-display leading-tight">
+                    A Experiência Única em Foz
+                </h1>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-white font-label-caps text-label-caps px-10 py-5 hover:bg-primary-container transition-all active:scale-95 duration-150">
+                        EXPLORAR AGORA
+                    </button>
+<button class="border border-white text-white font-label-caps text-label-caps px-10 py-5 hover:bg-white hover:text-primary transition-all active:scale-95 duration-150">
+                        VER PACOTES
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Grid Categories Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="space-y-2">
+<span class="text-label-caps font-label-caps text-primary">DESTINOS E SERVIÇOS</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg max-w-xl">Curadoria de experiências que transformam sua viagem.</h2>
+</div>
+<a class="text-label-caps font-label-caps border-b border-on-surface pb-1 hover:text-primary hover:border-primary transition-all" href="#">VER TODOS OS DESTINOS</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-card-gap group">
+<!-- Cataratas Card -->
+<div class="relative aspect-[3/4] overflow-hidden cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 hover:scale-110" data-alt="A close-up artistic shot of water droplets from a waterfall, reflecting sunlight in a lush rainforest setting. The lighting is bright and natural, creating a sense of freshness and vitality. The overall aesthetic is clean and modern, following the professional travel photography style of a luxury brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQn-ivUhQ6cWw2C9tIyJrORpehr6VVQ8mNiA1_I1B3RNOQ3L4U9ndFdRGKNktzUCQdH-1CiUdFYJa-FQslxJ1hgD2CL7rZL3UPFx5q9OnIE81J_98_Wisr03JRzHElxGIqdABEBULdKbz5SSEnlphVZRqEuwslnsGHRJWFePhp9FGkwiweiKRvt_8LdrQ5oBfRAF2U8c5qG7alimekXAQBii7ftyYEr2Z0Db5yoUxthgBqybTCpmY')">
+</div>
+<div class="absolute inset-0 text-overlay-gradient flex flex-col justify-end p-8">
+<span class="text-label-caps font-label-caps text-white/70 mb-2">01</span>
+<h3 class="text-white font-headline-sm text-headline-sm">Cataratas</h3>
+</div>
+</div>
+<!-- Compras Card -->
+<div class="relative aspect-[3/4] overflow-hidden cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 hover:scale-110" data-alt="A minimalist architectural detail of a modern, upscale shopping center in Foz do Iguaçu. The design features clean lines, glass surfaces, and warm accent lighting. The mood is sophisticated and elegant, emphasizing a premium retail experience within a bright, contemporary environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzBiaYLJHwzcFEXTm6B04VjJTHYgK2c50hnMmpSJFbLjD-ujA3pU8xUxtoD7gLXNatP_5qAroTzojwcoUC401I9Gb7YZGR8PKp5NeSN7_LwyFgRI2Ia1tDlADzyp3pZ-yI9yNoX02zFIqbDHxTOriZAacZqNDOOb04aaAN2muGt4a6wGV47Io4CYJauX7kp1639TYpy-PSg1p-zOgU5jvGm5Kj86eMJrZBe7-zvH9hS-dXuCzRk_8')">
+</div>
+<div class="absolute inset-0 text-overlay-gradient flex flex-col justify-end p-8">
+<span class="text-label-caps font-label-caps text-white/70 mb-2">02</span>
+<h3 class="text-white font-headline-sm text-headline-sm">Compras</h3>
+</div>
+</div>
+<!-- Aventura Card -->
+<div class="relative aspect-[3/4] overflow-hidden cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 hover:scale-110" data-alt="A dynamic shot of a white-water rafting boat navigating through rapids with lush tropical greenery in the background. The action is captured with a high shutter speed, showing clear water splashes and the excitement of adventure. The lighting is high-key and vibrant, reflecting a premium outdoor experience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAB2rs4vNBNc25b_F1334MqzyiKKEExEI4tRotFHtfaClRtW9yI8NBzU7vlzkHwAuZc_zl8RoZbHVPdNEzwV0ctZNwoZ8lhnoACWgzpAvgX7h2n7PjExhbkV2f4SEeSnagaT_2NDILoziY_kzAROm5dDRAUYlEyHIXiJ61Io5OQuS70jZMJdrcKB1vFOqlEiBinSvZ7RQ_L0Pdl2jHswKN7BHmTq9ReAJ8Mz6V4MhDAGx4PwTkNloI')">
+</div>
+<div class="absolute inset-0 text-overlay-gradient flex flex-col justify-end p-8">
+<span class="text-label-caps font-label-caps text-white/70 mb-2">03</span>
+<h3 class="text-white font-headline-sm text-headline-sm">Aventura</h3>
+</div>
+</div>
+<!-- Gastronomia Card -->
+<div class="relative aspect-[3/4] overflow-hidden cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 hover:scale-110" data-alt="A high-end gourmet dish featuring local ingredients from the Foz do Iguaçu region, presented on a minimalist ceramic plate. The background is a blurred, warm-toned upscale restaurant setting. The lighting is soft and directional, highlighting the textures of the food in a sophisticated editorial style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDlMcrVTAlto0n3saVk80UGtbPO45Owq0Q8-Vfly7Rd_huq1OdKf_Paucbd288tCIRguHEECTD3YyflVm9Nfdw_7iKbPAqI7A9hbyId5xe33FVewqA5SpF4LBIk4N0Wy_oFI-HL8948T7IO2fNUU4PTt7dP8tL3zapL8OqRE2E9QGDq_fj9jrqRsfqd-5VNjkUIeHQNVb_in1F679SOGTyBwnqMa7CazqoyYLTJHYahgOkufipL2Ic')">
+</div>
+<div class="absolute inset-0 text-overlay-gradient flex flex-col justify-end p-8">
+<span class="text-label-caps font-label-caps text-white/70 mb-2">04</span>
+<h3 class="text-white font-headline-sm text-headline-sm">Gastronomia</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Showcase Section (Reference Style) -->
+<section class="bg-surface-container-low py-section-gap overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="text-label-caps font-label-caps text-primary">DESCUBRA O INESPERADO</span>
+<h2 class="font-display text-[42px] md:text-headline-lg leading-tight">Muito além das águas. Um mergulho na cultura local.</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg">
+                    Oferecemos roteiros exclusivos que integram o melhor da fronteira entre Brasil, Argentina e Paraguai. Do café da manhã com vista para o Rio Paraná aos jantares secretos sob a luz da lua.
+                </p>
+<div class="flex gap-4">
+<button class="bg-tertiary text-white font-label-caps text-label-caps px-10 py-5 hover:bg-tertiary-container transition-all">
+                        CONHEÇA OS ROTEIROS
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-video w-full overflow-hidden">
+<img alt="Galeria de Experiências" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5fPeLQJNZoJEDd1bUCl_iYxbv0KkJHMjHoNjSORJjtYoe_JWdBFxWoy6fY_nA06vGxwfW60KZ0W7gQ_YiVExVbBsjQVwZ5SHCKjzOdGwJOdlCsg9fiiOjNBMIg77vLgBpCV4k8nM1ipIS5uWf5wPVX_KhMRsU-NsrxGisNxkZcv7cqbjOInhytn3ufQp23POHeY-4A5GPxg4eSNSmKPv_rw6ggnthQ8t5ih9t6IVUXPKNxlyo7kWwATUoGEVzaJvf"/>
+</div>
+<div class="absolute -bottom-10 -left-10 hidden md:block w-64 aspect-square bg-white p-8 border border-outline-variant">
+<p class="font-label-caps text-label-caps text-primary mb-4">DESTAQUE</p>
+<p class="font-headline-sm text-headline-sm leading-tight mb-4">Tour das Três Fronteiras</p>
+<a class="material-symbols-outlined text-primary text-3xl" href="#">arrow_forward</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter/CTA -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col items-center text-center">
+<div class="max-w-2xl space-y-8">
+<h2 class="font-display text-[32px] md:text-headline-lg">Receba curadoria de viagens direto no seu e-mail.</h2>
+<form class="w-full flex flex-col md:flex-row gap-4 mt-8">
+<div class="flex-grow">
+<input class="w-full border-0 border-b border-outline py-4 px-0 focus:ring-0 focus:border-primary bg-transparent font-label-caps text-label-caps text-on-surface placeholder:text-outline-variant" placeholder="SEU MELHOR E-MAIL" type="email"/>
+</div>
+<button class="bg-primary text-white font-label-caps text-label-caps px-12 py-4 hover:bg-primary-container transition-colors whitespace-nowrap" type="submit">
+                    INSCREVER-SE
+                </button>
+</form>
+<p class="text-label-caps font-label-caps text-on-surface-variant opacity-60">Respeitamos sua privacidade. Cancele quando quiser.</p>
+</div>
+</section>
+<!-- Footer Shell -->
+<footer class="full-width bg-surface-container-highest border-t border-outline-variant px-margin-mobile md:px-margin-desktop py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="space-y-6">
+<span class="text-headline-sm font-headline-sm font-bold text-primary">Sisi Viagens</span>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-xs">
+                Sua parceira exclusiva para vivenciar o melhor que a Terra das Cataratas tem a oferecer.
+            </p>
+</div>
+<div class="space-y-6">
+<h4 class="text-label-caps font-label-caps text-primary">DESTINOS</h4>
+<ul class="space-y-3">
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Cataratas do Iguaçu</a></li>
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Compras no Paraguai</a></li>
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Puerto Iguazú</a></li>
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Itaipu Binacional</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-label-caps font-label-caps text-primary">EMPRESA</h4>
+<ul class="space-y-3">
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Trabalhe Conosco</a></li>
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Termos de Uso</a></li>
+<li><a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Políticas de Privacidade</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-label-caps font-label-caps text-primary">CONTATO</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">phone</span>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">WhatsApp</a>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+</li>
+<li class="pt-4">
+<p class="text-label-caps font-label-caps text-on-surface-variant opacity-60">
+                        © 2024 Sisi Viagens e Turismo.<br/>Foz do Iguaçu, Brasil.
+                    </p>
+</li>
+</ul>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the navigation background
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-surface/90', 'shadow-sm');
+                nav.classList.remove('bg-surface/10');
+            } else {
+                nav.classList.remove('bg-surface/90', 'shadow-sm');
+                nav.classList.add('bg-surface/10');
+            }
+        });
+    </script>
+</body></html>
